@@ -1,0 +1,127 @@
+
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="For Zahra ❤️"
+  description="A little universe made just for Zahra."
+>
+  <main class="love-page">
+    <div class="cosmic-stars" aria-hidden="true"></div>
+
+    <!-- Entrance -->
+    <section class="love-hero">
+      <div class="love-content">
+        <p class="love-kicker">A LITTLE UNIVERSE, JUST FOR YOU</p>
+
+        <div class="love-orbit" aria-hidden="true">
+          <div class="orbit-ring"></div>
+          <div class="orbit-heart">♥</div>
+        </div>
+
+        <h1>Hey, Zahra<span>.</span></h1>
+
+        <p class="love-subtitle">
+          Somewhere in this enormous universe,
+          there's a little corner that will always be yours.
+        </p>
+
+        <button class="love-button" id="openSurprise" type="button">
+          There's something I want to tell you
+          <span>↗</span>
+        </button>
+
+        <p class="love-note">Made with love, just for you.</p>
+      </div>
+    </section>
+
+    <!-- Envelope -->
+    <section class="love-screen" id="envelopeScreen" hidden>
+      <div class="love-panel">
+        <p class="love-kicker">A MESSAGE FROM MEHDI</p>
+
+        <div class="letter-envelope" aria-hidden="true">
+          <div class="envelope-flap"></div>
+          <div class="envelope-heart">♥</div>
+        </div>
+
+        <h2>A letter for Zahra</h2>
+        <p>There are a few things I want you to know.</p>
+
+        <button class="love-button" id="openLetter" type="button">
+          Open my letter <span>♥</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Apology letter -->
+    <section class="love-screen" id="letterScreen" hidden>
+      <article class="love-letter-card">
+        <p class="love-kicker">A FEW WORDS FROM MY HEART</p>
+
+        <h2>Dear Zahra,</h2>
+
+        <div class="letter-body">
+          <p>
+            I know you love talking on the phone, and I know you've wanted
+            me to call you more often.
+          </p>
+
+          <p>
+            You're right. I shouldn't always leave it to texting.
+            Sometimes hearing someone's voice, laughing together, and
+            talking about random things means so much more than a hundred messages.
+          </p>
+
+          <p>
+            I'm sorry I haven't made enough effort to do that.
+            I never want you to feel like I don't enjoy talking to you
+            or that you're not important to me.
+          </p>
+
+          <p>
+            You deserve to feel loved, appreciated, and wanted.
+            I want to be better at showing you that, not just saying it.
+          </p>
+
+          <p>
+            I can't go back and change the moments I missed,
+            but I can make an effort from now on.
+          </p>
+
+          <p class="letter-ending">
+            And I'd really love to hear your voice. ❤️
+          </p>
+        </div>
+
+        <div class="letter-signature">
+          Yours,<br />
+          <span>Mehdi</span>
+        </div>
+
+        <div class="letter-call">
+          <p class="love-kicker">ONE LAST THING</p>
+          <h3>Can I hear your voice?</h3>
+          <p>I'd love to talk to you.</p>
+
+          <a
+            class="call-button"
+            href="tel:+989100269011"
+          >
+            <span class="call-icon">♡</span>
+            <span>
+              <strong>Call Mehdi</strong>
+              <small>+989100269011</small>
+            </span>
+            <span class="call-arrow">↗</span>
+          </a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    import "../scripts/mygf.js";
+  </script>
+</BaseLayout>
